@@ -22,5 +22,6 @@ public class BookingMainApp {
         ApplicationContext context1 = new AnnotationConfigApplicationContext(BusBookingConfiguration.class);
         OnlineBookingService b1 = context1.getBean("bus1", OnlineBookingService.class);
         System.out.println(b1);
+        System.out.println("---------------------------------------------------------------------------------");
     }
 }
