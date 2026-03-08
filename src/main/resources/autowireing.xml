@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+<!--  SETTER Autowiring  -->
+
+<!--    <bean id="address" class="org.example.autowiring.xmlbased.Address">-->
+<!--        <property name="city" value="Beed"/>-->
+<!--        <property name="pinCode" value="431122"/>-->
+<!--    </bean>-->
+
+<!--    <bean id="std1" class="org.example.autowiring.xmlbased.Student" autowire="byName">-->
+<!--        <property name="id" value="101"/>-->
+<!--        <property name="name" value="Avinash"/>-->
+<!--    </bean>-->
+
+<!--    <bean id="std1" class="org.example.autowiring.xmlbased.Student" autowire="byType">-->
+<!--        <property name="id" value="101"/>-->
+<!--        <property name="name" value="Avinash"/>-->
+<!--    </bean>-->
+
+<!-- COSTRUCTOR Autowiring  -->
+
+    <bean id="address" class="org.example.autowiring.xmlbased.Address">
+        <constructor-arg value="Beed"/>
+        <constructor-arg value="431122"/>
+    </bean>
+
+    <bean id="std1" class="org.example.autowiring.xmlbased.Student" autowire="constructor">
+       <constructor-arg value="101" index="0"/>
+        <constructor-arg value="Avinash" index="1"/>
+    </bean>
+
+
+</beans>

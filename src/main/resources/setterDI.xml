@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!--Dependency Injection (Setter DI)-->
+    <bean id="address" class="org.example.setterConstDependency.Address">
+        <property name="houseNo" value="45"/>
+        <property name="city" value="Beed"/>
+        <property name="pinCode" value="431122"/>
+    </bean>
+
+    <bean id="customer" class="org.example.setterConstDependency.Customer">
+        <property name="id" value="101"/>
+        <property name="name" value="Avinash"/>
+        <property name="address" ref="address"/>
+    </bean>
+
+
+    <!--Dependency Injection(Constructor)-->
+    <bean id="address1" class="org.example.setterConstDependency.Address">
+        <constructor-arg value="2001"/>
+        <constructor-arg value="Beed"/>
+        <constructor-arg value="431122"/>
+    </bean>
+
+    <bean id="customer1" class="org.example.setterConstDependency.Customer">
+        <constructor-arg value="3"/>
+        <constructor-arg value="Avi"/>
+        <constructor-arg ref="address1"/>
+    </bean>
+
+
+</beans>

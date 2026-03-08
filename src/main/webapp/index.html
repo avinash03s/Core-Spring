@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeamStack – Welcome</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background:linear-gradient(135deg,#f4f6f9,#dfe6ef);
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:16px;
+            overflow:hidden;
+        }
+
+        /* Background Accent */
+        .bg-accent{
+            position:absolute;
+            right:-200px;
+            top:-200px;
+            width:700px;
+            height:700px;
+            background:linear-gradient(135deg,#ff6b35,#ff8c42);
+            border-radius:50%;
+            z-index:0;
+        }
+
+        /* Card */
+        .welcome-card{
+            background:#ffffff;
+            max-width:420px;
+            width:100%;
+            padding:40px 32px;
+            border-radius:18px;
+            box-shadow:0 20px 50px rgba(0,0,0,0.12);
+            text-align:center;
+            position:relative;
+            z-index:1;
+        }
+
+        /* Logo */
+        .logo h1{
+            font-size:36px;
+            color:#ff6b35;
+            margin-bottom:6px;
+        }
+
+        .logo p{
+            font-size:11px;
+            color:#888;
+            letter-spacing:1.6px;
+            text-transform:uppercase;
+            margin-bottom:28px;
+        }
+
+        /* Title */
+        .welcome-title{
+            font-size:24px;
+            font-weight:600;
+            color:#2f3a45;
+            margin-bottom:26px;
+        }
+
+        /* Buttons */
+        .btn{
+            width:100%;
+            padding:12px;
+            font-size:15px;
+            font-weight:600;
+            border-radius:12px;
+            cursor:pointer;
+            transition:all 0.25s ease;
+        }
+
+        .btn-primary{
+            background:linear-gradient(135deg,#ff6b35,#ff8c42);
+            border:none;
+            color:#fff;
+            margin-bottom:14px;
+        }
+
+        .btn-primary:hover{
+            box-shadow:0 10px 25px rgba(255,107,53,0.35);
+        }
+
+        .btn-outline{
+            background:#fff;
+            border:2px solid #ff6b35;
+            color:#ff6b35;
+        }
+
+        .btn-outline:hover{
+            background:#ff6b35;
+            color:#fff;
+        }
+
+        /* Mobile */
+        @media(max-width:480px){
+            .welcome-card{
+                padding:30px 22px;
+            }
+
+            .logo h1{
+                font-size:32px;
+            }
+
+            .welcome-title{
+                font-size:22px;
+            }
+        }
+   /* tumhara existing CSS */
+
+   /* === TS LOGO CIRCLE === */
+   .ts-logo-circle{
+       position:absolute;
+       right:140px;
+       bottom:120px;
+       width:160px;
+       height:160px;
+       background:#ffffff;
+       border-radius:50%;
+       display:flex;
+       align-items:center;
+       justify-content:center;
+       box-shadow:0 15px 35px rgba(0,0,0,0.15);
+       z-index:2;
+   }
+
+   .ts-logo-circle span{
+       font-size:42px;
+       font-weight:700;
+       color:#ff6b35;
+   }
+
+   @media(max-width:768px){
+       .ts-logo-circle{
+           width:120px;
+           height:120px;
+           right:60px;
+           bottom:80px;
+       }
+   }
+
+   @media(max-width:480px){
+       .ts-logo-circle{
+           display:none;
+       }
+   }
+
+    </style>
+</head>
+
+<body>
+
+<div class="bg-accent"></div>
+
+<div class="welcome-card">
+
+    <div class="logo">
+        <h1>TeamStack</h1>
+        <p>Collaboration Made Simple</p>
+    </div>
+
+    <div class="welcome-title">
+        Welcome to TeamStack
+    </div>
+
+    <button class="btn btn-primary" onclick="location.href='login.html'">
+        Login
+    </button>
+
+    <button class="btn btn-outline" onclick="location.href='register.html'">
+        Register
+    </button>
+
+</div>
+<div class="ts-logo-circle">
+    <span>TS</span>
+</div>
+
+</body>
+</html>
